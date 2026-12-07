@@ -1,0 +1,7 @@
+[
+  {"q": "What are your opening hours?", "a": "We are open Monday to Saturday, 9:00 to 20:00."},
+  {"q": "How long does delivery take?", "a": "Delivery takes 1-3 business days within the city and 3-7 days nationwide."},
+  {"q": "Can I return a product?", "a": "Yes, you can return any unused product within 14 days with the receipt."},
+  {"q": "What payment methods do you accept?", "a": "We accept cash, bank cards, Click and Payme."},
+  {"q": "Do you offer discounts?", "a": "New customers get 10% off the first order with code WELCOME10."}
+]
